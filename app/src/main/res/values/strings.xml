@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ContactsApp</string>
+    <string name="contacts">Contacts</string>
+    <string name="grid_layout">Grid</string>
+    <string name="linear_layout">Linear</string>
+    <string name="search_contacts">Search contacts</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="contact_details">Contact Details</string>
+    <string name="name">Name</string>
+    <string name="phone">Phone</string>
+    <string name="email">Email</string>
+    <string name="notes">Notes</string>
+    <string name="call">Call</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="delete_contact_preamble">Deleted</string>
+    <string name="empty_not_saved">Name and phone are required</string>
+    <string name="contact_added">Contact added</string>
+    <string name="contact_updated">Contact updated</string>
+    <string name="contact_deleted">Contact deleted</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ContactsApp" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.ContactsApp" parent="Base.Theme.ContactsApp" />
+</resources>
